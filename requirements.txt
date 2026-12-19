@@ -1,0 +1,8 @@
+pyspark==3.5.5
+sdv==2.2.0
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+torch
