@@ -23,7 +23,7 @@ We make **synthetic data**: new, fake students with the same patterns as real on
 | `synthetic_students.ipynb` | The full notebook with all outputs (Parts A–E) |
 | `make_dashboard.py` | Builds the Plotly dashboard from the result CSVs |
 | `dashboard.html` | The finished dashboard. Download it and open it in a browser |
-| `results/` | Result tables (CSV) used by the dashboard and the report |
+| `results.zip` | Result tables (CSV) used by the dashboard and the report. Unzip to use them |
 | `requirements.txt` | Python packages |
 | `BigData_Project_Report.docx` | The final report |
 
